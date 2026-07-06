@@ -1,0 +1,174 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(to bottom,#1a0000,#000);
+    color:white;
+}
+
+/* Page Title */
+.page-title{
+    text-align:center;
+    padding:40px 0;
+    font-size:50px;
+    color:white;
+    text-shadow:0 0 15px red;
+}
+
+/* Section */
+.heroes-section{
+    width:90%;
+    margin:auto;
+    padding-bottom:50px;
+}
+
+/* Hero Card */
+.hero-card{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    margin-bottom:60px;
+    background:rgba(255,255,255,0.05);
+    border-radius:20px;
+    padding:25px;
+    transition:0.4s;
+}
+
+.hero-card:hover{
+    transform:translateY(-8px);
+    background:rgba(255,255,255,0.08);
+}
+
+/* Image Container */
+.hero-image{
+    width:300px;
+    min-width:300px;
+    border-radius:20px;
+    overflow:hidden;
+    position:relative;
+}
+
+.hero-image img{
+    width:100%;
+    display:block;
+    border-radius:20px;
+    transition:0.5s;
+}
+
+.hero-image:hover img{
+    transform:scale(1.08);
+}
+
+/* Hero Info */
+.hero-info{
+    flex:1;
+}
+
+.hero-info h2{
+    font-size:38px;
+    margin-bottom:15px;
+}
+
+.hero-info p{
+    font-size:20px;
+    line-height:1.8;
+    text-align:justify;
+}
+
+/* ---------------- */
+/* GLOW ANIMATIONS */
+/* ---------------- */
+
+/* Iron Man */
+.ironman-glow{
+    animation:ironGlow 3s infinite alternate;
+}
+
+@keyframes ironGlow{
+    from{
+        box-shadow:
+        0 0 15px #ff0000,
+        0 0 30px #ff3300;
+    }
+    to{
+        box-shadow:
+        0 0 30px #ff0000,
+        0 0 60px #ff6600,
+        0 0 90px #ff9900;
+    }
+}
+
+/* Captain America */
+.captain-glow{
+    animation:captainGlow 3s infinite alternate;
+}
+
+@keyframes captainGlow{
+    from{
+        box-shadow:0 0 20px #0066ff;
+    }
+    to{
+        box-shadow:
+        0 0 40px #0066ff,
+        0 0 80px #00aaff;
+    }
+}
+
+/* Hulk */
+.hulk-glow{
+    animation:hulkGlow 3s infinite alternate;
+}
+
+@keyframes hulkGlow{
+    from{
+        box-shadow:0 0 20px #00ff00;
+    }
+    to{
+        box-shadow:
+        0 0 40px #00ff00,
+        0 0 80px #66ff66;
+    }
+}
+
+/* Thor */
+.thor-glow{
+    animation:thorGlow 3s infinite alternate;
+}
+
+@keyframes thorGlow{
+    from{
+        box-shadow:0 0 20px #00ccff;
+    }
+    to{
+        box-shadow:
+        0 0 40px #00ccff,
+        0 0 80px #66ffff;
+    }
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+
+    .hero-card{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-image{
+        width:100%;
+        max-width:300px;
+        min-width:auto;
+    }
+
+    .hero-info h2{
+        font-size:30px;
+    }
+
+    .hero-info p{
+        font-size:18px;
+    }
+}

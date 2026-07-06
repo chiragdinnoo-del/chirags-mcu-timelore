@@ -1,0 +1,176 @@
+/* Background */
+
+body{
+    margin:0;
+    padding:0;
+    background-image: url("https://wallpapercave.com/download/marvel-cinematic-universe-wallpapers-wp2436369");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Dark overlay */
+
+.overlay{
+    background:rgba(0,0,0,.75);
+    min-height:100vh;
+}
+
+/* Card */
+
+ .stone-card{
+
+    text-align:center;
+    transition:.5s;
+
+}
+
+/* Cylinder Images */
+
+.stone{
+
+    width:100px;
+    height:100px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+
+    transition:.5s;
+
+    cursor:pointer;
+
+}
+
+/* Description */
+
+.description{
+
+    margin-top:20px;
+
+    background:rgba(255,255,255,.10);
+
+    padding:15px;
+
+    border-radius:20px;
+
+    min-height:220px;
+
+    box-shadow:0px 0px 15px rgba(0,0,0,.5);
+    overflow:hidden;
+
+}
+
+.description h4{
+
+    font-weight:bold;
+    font-style: italic;
+
+}
+
+.description p{
+
+    font-size:14px;
+
+    text-align:justify;
+
+}
+
+/* Hover Effects */
+
+.space:hover{
+
+    box-shadow:
+    0 0 20px #00bfff,
+    0 0 40px #00bfff,
+    0 0 70px #00bfff;
+
+    transform:scale(1.08);
+
+}
+
+.mind:hover{
+
+    box-shadow:
+    0 0 20px yellow,
+    0 0 40px yellow,
+    0 0 70px yellow;
+
+    transform:scale(1.08);
+
+}
+
+.reality:hover{
+
+    box-shadow:
+    0 0 20px red,
+    0 0 40px red,
+    0 0 70px red;
+
+    transform:scale(1.08);
+
+}
+
+.power:hover{
+
+    box-shadow:
+    0 0 20px purple,
+    0 0 40px purple,
+    0 0 70px purple;
+
+    transform:scale(1.08);
+
+}
+
+.time:hover{
+
+    box-shadow:
+    0 0 20px lime,
+    0 0 40px lime,
+    0 0 70px lime;
+
+    transform:scale(1.08);
+
+}
+
+.soul:hover{
+
+    box-shadow:
+    0 0 20px orange,
+    0 0 40px orange,
+    0 0 70px orange;
+
+    transform:scale(1.08);
+
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.stone{
+
+    width:200px;
+    height:190px;
+
+}
+
+.description{
+
+    min-height:190px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.description{
+
+    min-height:auto;
+
+}
+
+}
